@@ -1,0 +1,25 @@
+@import "tailwindcss";
+body{background:#f4f7fa;color:#172941;font-family:Inter,system-ui,sans-serif}
+[aria-invalid=true]{border-color:#be123c}
+@media(max-width:440px){main>div:first-child>div{gap:8px;font-size:12px}}
+.wrap{width:min(1160px,94%);margin:auto}
+header,form,section{background:white;border:1px solid #dce4eb}
+.logo{background:#124b4c;color:white;padding:4px 11px;border-radius:10px;font:bold 26px Georgia}
+form,section{min-width:0;padding:clamp(16px,3vw,28px);border-radius:16px;box-shadow:0 4px 16px #183a5106;overflow-wrap:anywhere}
+h2{font-size:19px;font-weight:650}
+h3{font-weight:600}
+p,details{color:#516479;font-size:14px;line-height:1.6;margin-block:8px}
+label{font-size:13px;font-weight:600;min-width:0}
+input,textarea{display:block;width:100%;border:1px solid #ced9e3;border-radius:8px;padding:10px;margin-top:6px;font-size:14px;font-weight:400;outline-color:#008778}
+input:read-only{background:#f4f7fa}
+button,a{border:1px solid #b6d4cf;border-radius:8px;padding:9px 13px;font-size:13px;font-weight:600;color:#06695e;cursor:pointer}
+button:hover,a:hover{background:#edfafa}
+.primary,button[aria-pressed=true]{background:#09695f;color:white}
+.primary{width:100%;padding:13px;font-size:15px}
+button:disabled{opacity:.5;cursor:default}
+.finding{padding:16px;background:#fff8eb;border:1px solid #f7dfad;border-radius:10px;font-size:14px;margin-bottom:12px}
+.finding button{margin:12px 6px 0 0}
+blockquote{padding-left:10px;border-left:3px solid #dfa544}
+details{margin:18px 0}summary{cursor:pointer}
+article{font:16px/1.6 Georgia,serif;margin:24px 0}
+article div{margin-bottom:16px}article div:first-child{font-weight:bold;text-align:center}

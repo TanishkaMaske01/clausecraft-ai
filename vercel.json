@@ -1,0 +1,6 @@
+{
+  "framework": "vite",
+  "functions": {
+    "api/contract.js": { "maxDuration": 90 }
+  }
+}

@@ -1,0 +1,6 @@
+.env*
+*.docx
+screenshots/
+node_modules/
+dist/
+.git/
